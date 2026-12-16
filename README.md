@@ -57,3 +57,4 @@ Os bugs foram registrados no Jira (IDs P4-1 a P4-44).
 - Automatizar os testes de API (por exemplo, com Python e Requests)
 - Criar coleções do Postman com variáveis e testes automáticos
 - Incluir testes de autorização e de desempenho
+
